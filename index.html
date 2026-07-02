@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Роддом «Аистёнок» — С любовью в новую жизнь</title>
+  <link rel="stylesheet" href="assets/styles/style.css">
+</head>
+<body>
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-icon">👶</div>
+      <div class="preloader-text">Загружаем чудо<span class="preloader-dots"></span></div>
+    </div>
+  </div>
+  <div class="progress-bar" id="progressBar"></div>
+  <nav id="navbar">
+    <div class="logo" onclick="scrollToSection('hero')">
+      <span class="logo-icon">👶</span> Аистёнок
+    </div>
+    <ul class="nav-links">
+      <li><a href="#hero" class="active">Главная</a></li>
+      <li><a href="#about">О нас</a></li>
+      <li><a href="#services">Услуги</a></li>
+      <li><a href="#calculators">Калькуляторы</a></li>
+      <li><a href="#team">Врачи</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" title="Сменить тему">🌙</button>
+      <button class="nav-btn-cta" onclick="openModal()">Записаться</button>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="floating-icons">
+      <span>🍼</span><span>🧸</span><span>💗</span><span>🌸</span><span>✨</span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✨ Лучший роддом города с 1985 года</div>
+      <h1 class="hero-title">С любовью<br>в новую жизнь</h1>
+      <p class="hero-subtitle">Современный родильный дом, где каждый малыш встречает мир в атмосфере заботы, тепла и
+        профессионализма</p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary" onclick="openModal()">Записаться на приём</button>
+        <button class="btn btn-secondary" onclick="scrollToSection('calculators')">Калькуляторы</button>
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <h2 class="section-title">О нашем роддоме</h2>
+    <p class="section-subtitle">Уже более 35 лет мы помогаем появиться на свет самым счастливым событиям в жизни каждой
+      семьи</p>
+    <div class="about-grid">
+      <div class="about-image fade-in"></div>
+      <div class="fade-in">
+        <h3 style="font-size: 1.8rem; margin-bottom: 20px;">Забота, проверенная временем</h3>
+        <p style="line-height: 1.8; color: #5a4a52; margin-bottom: 20px;">
+          Роддом «Аистёнок» — это современное медицинское учреждение, оснащённое передовым оборудованием. Наша команда
+          состоит из высококвалифицированных специалистов, которые окружат вас вниманием на каждом этапе.
+        </p>
+        <p style="line-height: 1.8; color: #5a4a52;">
+          Мы создали все условия для комфортных родов и послеродового восстановления: индивидуальные родильные залы,
+          палаты повышенной комфортности, отделение реанимации новорождённых и школа для будущих мам.
+        </p>
+        <div class="stats">
+          <div class="stat-card">
+            <div class="stat-number" data-target="35">0</div>
+            <div class="stat-label">лет опыта</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="50000">0</div>
+            <div class="stat-label">малышей родилось</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="98">0</div>
+            <div class="stat-label">% довольных мам</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="services">
+    <h2 class="section-title">Наши услуги</h2>
+    <p class="section-subtitle">Полный спектр медицинской помощи для мам и малышей</p>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-icon">🤰</div>
+        <h3>Ведение беременности</h3>
+        <p>Наблюдение на всех сроках, УЗИ-диагностика, скрининги и консультации специалистов</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">👶</div>
+        <h3>Роды и принятие</h3>
+        <p>Индивидуальные родильные залы, партнёрские роды, эпидуральная анестезия 24/7</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">🍼</div>
+        <h3>Послеродовой уход</h3>
+        <p>Комфортные палаты, помощь в налаживании грудного вскармливания, патронаж</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">🩺</div>
+        <h3>Неонатология</h3>
+        <p>Современное отделение для новорождённых с реанимацией и выхаживанием</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">📚</div>
+        <h3>Школа для мам</h3>
+        <p>Курсы подготовки к родам, йога для беременных, обучение уходу за малышом</p>
+      </div>
+      <div class="service-card fade-in">
+        <div class="service-icon">💝</div>
+        <h3>VIP-палаты</h3>
+        <p>Индивидуальные номера с удобствами, персональным меню и обслуживанием</p>
+      </div>
+    </div>
+  </section>
+  <section id="calculators">
+    <h2 class="section-title">Полезные калькуляторы</h2>
+    <p class="section-subtitle">Рассчитайте дату родов, стоимость услуг или оптимальный набор веса</p>
+
+    <div class="calc-tabs">
+      <button class="calc-tab active" data-tab="pregnancy">🤰 Календарь беременности</button>
+      <button class="calc-tab" data-tab="price">💰 Стоимость услуг</button>
+      <button class="calc-tab" data-tab="bmi">⚖️ ИМТ и набор веса</button>
+    </div>
+    <div class="calc-panel active" id="panel-pregnancy">
+      <div class="calc-grid">
+        <div>
+          <h3 style="margin-bottom: 20px; color: var(--deep-pink);">📅 Рассчитайте дату родов</h3>
+          <div class="calc-input-group">
+            <label>Дата последних месячных (ЛМП)</label>
+            <input type="date" id="lmpDate">
+          </div>
+          <div class="calc-input-group">
+            <label>Или дата зачатия</label>
+            <input type="date" id="conceptionDate">
+          </div>
+          <button class="btn btn-primary" onclick="calculatePregnancy()" style="width: 100%;">Рассчитать</button>
+          <p style="margin-top: 15px; font-size: 0.85rem; color: #7a6470;">
+            💡 Расчёт приблизительный. Точную дату определит врач на УЗИ.
+          </p>
+        </div>
+        <div class="calc-result" id="pregnancyResult">
+          <h3>Результат расчёта</h3>
+          <p style="color: #7a6470; text-align: center; padding: 30px 0;">
+            Введите дату и нажмите «Рассчитать»
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="calc-panel" id="panel-price">
+      <div class="calc-grid">
+        <div>
+          <h3 style="margin-bottom: 20px; color: var(--deep-pink);">🛒 Выберите услуги</h3>
+          <div id="servicesList"></div>
+        </div>
+        <div>
+          <div class="total-box">
+            <div class="total-label">Итого к оплате:</div>
+            <div class="total-amount" id="totalPrice">0 ₽</div>
+          </div>
+          <div class="calc-result" style="margin-top: 25px;">
+            <h3>Выбранные услуги</h3>
+            <div id="selectedServices">
+              <p style="color: #7a6470; text-align: center; padding: 20px 0;">
+                Пока ничего не выбрано
+              </p>
+            </div>
+          </div>
+          <button class="btn btn-primary" onclick="openModal()" style="width: 100%; margin-top: 20px;">
+            Записаться с этими услугами
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="calc-panel" id="panel-bmi">
+      <div class="calc-grid">
+        <div>
+          <h3 style="margin-bottom: 20px; color: var(--deep-pink);">📊 Ваш индекс массы тела</h3>
+          <div class="calc-input-group">
+            <label>Рост до беременности (см)</label>
+            <input type="number" id="height" placeholder="165" min="100" max="250">
+          </div>
+          <div class="calc-input-group">
+            <label>Вес до беременности (кг)</label>
+            <input type="number" id="weightBefore" placeholder="60" min="30" max="200">
+          </div>
+          <div class="calc-input-group">
+            <label>Текущий срок (недели)</label>
+            <input type="number" id="currentWeek" placeholder="20" min="0" max="42">
+          </div>
+          <button class="btn btn-primary" onclick="calculateBMI()" style="width: 100%;">Рассчитать</button>
+        </div>
+        <div class="calc-result" id="bmiResult">
+          <h3>Результат</h3>
+          <p style="color: #7a6470; text-align: center; padding: 30px 0;">
+            Введите данные и нажмите «Рассчитать»
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="team">
+    <h2 class="section-title">Наши специалисты</h2>
+    <p class="section-subtitle">Команда профессионалов, которым можно доверять</p>
+    <div class="team-grid">
+      <div class="doctor-card fade-in">
+        <div class="doctor-photo">👩‍⚕️</div>
+        <div class="doctor-info">
+          <h3>Елена Смирнова</h3>
+          <p>Главный врач, акушер-гинеколог</p>
+          <p class="exp">Стаж: 25 лет</p>
+        </div>
+      </div>
+      <div class="doctor-card fade-in">
+        <div class="doctor-photo">👨‍⚕️</div>
+        <div class="doctor-info">
+          <h3>Андрей Петров</h3>
+          <p>Акушер-гинеколог высшей категории</p>
+          <p class="exp">Стаж: 18 лет</p>
+        </div>
+      </div>
+      <div class="doctor-card fade-in">
+        <div class="doctor-photo">👩‍⚕️</div>
+        <div class="doctor-info">
+          <h3>Мария Иванова</h3>
+          <p>Неонатолог, к.м.н.</p>
+          <p class="exp">Стаж: 15 лет</p>
+        </div>
+      </div>
+      <div class="doctor-card fade-in">
+        <div class="doctor-photo">👨‍⚕️</div>
+        <div class="doctor-info">
+          <h3>Дмитрий Козлов</h3>
+          <p>Анестезиолог-реаниматолог</p>
+          <p class="exp">Стаж: 20 лет</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="faq">
+    <h2 class="section-title">Частые вопросы</h2>
+    <p class="section-subtitle">Ответы на самые популярные вопросы наших пациенток</p>
+    <div class="faq-list">
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Как записаться на приём?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">
+          Записаться можно по телефону +7 (495) 123-45-67 (круглосуточно), через форму на сайте или лично в
+          регистратуре. Мы работаем без выходных.
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Какие документы нужны при поступлении?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">
+          Паспорт, полис ОМС/ДМС, СНИЛС, обменная карта из женской консультации, родовой сертификат. При партнёрских
+          родах — паспорт супруга и результаты его флюорографии.
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Возможны ли партнёрские роды?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">
+          Да, мы приветствуем присутствие близких на родах. Партнёр проходит бесплатные курсы подготовки, сдаёт анализы
+          и получает сертификат допуска.
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Что взять с собой в роддом?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">
+          Халат, ночную рубашку, тапочки, средства гигиены, послеродовые прокладки, бюстгальтер для кормления. Для
+          малыша — подгузники, пелёнки, одежду. Полный список выдаём при записи.
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Как проходит выписка?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">
+          На 3-5 день после естественных родов и на 7-9 день после кесарева. Организуем торжественную выписку с
+          шариками, фото и видеосъёмкой по вашему желанию.
+        </div>
+      </div>
+      <div class="faq-item fade-in">
+        <div class="faq-question">
+          <span>Есть ли школа для будущих мам?</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">
+          Да, еженедельно проводятся бесплатные занятия: дыхательные техники, подготовка к родам, грудное вскармливание,
+          уход за новорождённым, йога для беременных.
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="reviews">
+    <h2 class="section-title">Отзывы наших мам</h2>
+    <p class="section-subtitle">Истории счастья, которые рассказывают наши пациентки</p>
+    <div class="reviews-grid">
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Огромная благодарность всему персоналу! Чувствовала себя как в сказке. Врачи
+          внимательные, медсёстры заботливые. Дочка родилась здоровой и счастливой!</p>
+        <div class="review-author">
+          <div class="review-avatar">👩</div>
+          <div>
+            <h4>Анна К.</h4>
+            <span>Мама Софии</span>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Рожала второго ребёнка именно здесь. Всё на высшем уровне: чистота, комфорт,
+          профессионализм. Отдельное спасибо неонатологам за помощь с малышом!</p>
+        <div class="review-author">
+          <div class="review-avatar">👩</div>
+          <div>
+            <h4>Ольга М.</h4>
+            <span>Мама Артёма и Миши</span>
+          </div>
+        </div>
+      </div>
+      <div class="review-card fade-in">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">Партнёрские роды прошли идеально! Муж был рядом, врачи всё объясняли и поддерживали.
+          Палата после родов — как в хорошем отеле. Рекомендую всем!</p>
+        <div class="review-author">
+          <div class="review-avatar">👩</div>
+          <div>
+            <h4>Екатерина В.</h4>
+            <span>Мама Александра</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2 class="section-title">Свяжитесь с нами</h2>
+    <p class="section-subtitle">Мы всегда на связи и готовы ответить на все ваши вопросы</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item fade-in">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Адрес</h4>
+            <p>г. Москва, ул. Родниковая, 15</p>
+          </div>
+        </div>
+        <div class="contact-item fade-in">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Телефон</h4>
+            <p>+7 (495) 123-45-67 (круглосуточно)</p>
+          </div>
+        </div>
+        <div class="contact-item fade-in">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <p>info@aistenok.ru</p>
+          </div>
+        </div>
+        <div class="contact-item fade-in">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>Режим работы</h4>
+            <p>Родильное отделение — 24/7</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form fade-in" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <input type="text" placeholder="Ваше имя" required>
+        </div>
+        <div class="form-group">
+          <input type="tel" placeholder="Телефон" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Email">
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Ваше сообщение или вопрос"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Роддом «Аистёнок». Сделано с <span class="footer-heart">❤️</span> для самых маленьких</p>
+  </footer>
+  <button class="scroll-top" id="scrollTop" onclick="scrollToSection('hero')">↑</button>
+  <div class="modal-overlay" id="modal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal()">×</button>
+      <h2>Запись на приём</h2>
+      <p>Заполните форму, и мы свяжемся с вами в течение 15 минут</p>
+      <form onsubmit="handleModalSubmit(event)">
+        <div class="form-group">
+          <input type="text" placeholder="Ваше имя" required>
+        </div>
+        <div class="form-group">
+          <input type="tel" placeholder="Телефон" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Email">
+        </div>
+        <div class="calc-input-group">
+          <label>Услуга</label>
+          <select>
+            <option>Консультация акушера-гинеколога</option>
+            <option>Ведение беременности</option>
+            <option>Роды в индивидуальном зале</option>
+            <option>Партнёрские роды</option>
+            <option>VIP-палата</option>
+            <option>Школа для будущих мам</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Комментарий (необязательно)"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Отправить заявку</button>
+      </form>
+    </div>
+  </div>
+  <div class="toast-container" id="toastContainer"></div>
+  <script src="assets/scripts/script.js"></script>
+
+</body>
+
+</html>
